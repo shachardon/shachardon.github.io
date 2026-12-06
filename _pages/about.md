@@ -10,7 +10,7 @@ redirect_from:
 # Hero
 eyebrow: "Ph.D. candidate · NLP · The Hebrew University of Jerusalem"
 headline: "Studying how people and language models <em>learn from each other</em>."
-lede: "Hi, I'm Shachar 👋 I'm a Ph.D. candidate in Natural Language Processing at the Hebrew University of Jerusalem, supervised by [Omri Abend](https://www.cs.huji.ac.il/~oabend/), and a research intern at IBM Research."
+lede: "Hi, I'm Shachar 👋 I'm a Ph.D. candidate in Natural Language Processing at the Hebrew University of Jerusalem, supervised by [Omri Abend](https://www.cs.huji.ac.il/~oabend/), and a [Google PhD Fellow](https://research.google/programs-and-events/phd-fellowship/). I'm also a research intern at IBM Research."
 
 ---
 
